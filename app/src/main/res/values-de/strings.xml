@@ -1,0 +1,35 @@
+<resources>
+    <!-- Главный экран -->
+    <string name="scan_button">QR-Code scannen</string>
+    <string name="scan_hint">Tippen, um einen QR‑Code zu scannen</string>
+
+    <string name="dark_theme">Dunkles Design</string>
+    <string name="privacy_policy">Datenschutzerklärung</string>
+    <string name="auto_open_description">Links direkt nach dem Scannen öffnen</string>
+    <string name="auto_open_on">Links werden direkt nach dem Scannen geöffnet</string>
+    <string name="auto_open_off">Gescannte Links werden zuerst angezeigt</string>
+    <string name="language_menu_description">App-Sprache</string>
+
+    <!-- Разрешение на камеру -->
+    <string name="camera_permission_title">Kamerazugriff erforderlich</string>
+    <string name="camera_permission_rationale">Um QR-Codes zu scannen, benötigt die App Zugriff auf die Kamera.</string>
+    <string name="camera_permission_settings">Der Kamerazugriff wurde verweigert. Aktivieren Sie ihn in den App-Einstellungen: Berechtigungen → Kamera.</string>
+    <string name="action_allow">Zulassen</string>
+    <string name="action_open_settings">Einstellungen öffnen</string>
+    <string name="action_cancel">Abbrechen</string>
+
+    <!-- Экран сканера -->
+    <string name="scanner_hint">Richten Sie die Kamera auf einen QR-Code</string>
+    <string name="scanner_camera_error">Kamera konnte nicht gestartet werden</string>
+    <string name="action_close">Schließen</string>
+    <string name="torch_on">Taschenlampe einschalten</string>
+    <string name="torch_off">Taschenlampe ausschalten</string>
+
+    <!-- Результат сканирования -->
+    <string name="result_qr_description">Gescannter QR-Code</string>
+    <string name="action_open">Öffnen</string>
+    <string name="action_copy_link">Link kopieren</string>
+    <string name="action_copy_text">Text kopieren</string>
+    <string name="link_no_app">Keine App zum Öffnen dieses Links gefunden</string>
+    <string name="copied">Kopiert</string>
+</resources>

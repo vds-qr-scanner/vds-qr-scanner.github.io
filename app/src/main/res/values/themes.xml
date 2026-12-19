@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Тема окна. Родитель — AppCompat DayNight: этого требует AppCompatActivity
+        (смена языка и темы День/Ночь). Сам интерфейс рисует Compose (MaterialTheme).
+    -->
+    <style name="Theme.VDS_QRScanner" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>

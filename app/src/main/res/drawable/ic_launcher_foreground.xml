@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Передний план адаптивной иконки (Penpot: «Иконка приложения» → ic_launcher_foreground).
+    Слой 108×108 dp, логотип 52×52 dp по центру — внутри безопасной зоны 66 dp.
+    Геометрия — в values/launcher_icon_paths.xml (общая с монохромным слоем).
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Уголки сканера -->
+    <path
+        android:pathData="@string/launcher_brackets_path"
+        android:strokeWidth="4"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Упрощённый QR-код -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="@string/launcher_qr_path" />
+
+    <!-- Линия сканирования -->
+    <path
+        android:pathData="@string/launcher_scan_line_path"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFCA28"
+        android:strokeLineCap="round" />
+</vector>

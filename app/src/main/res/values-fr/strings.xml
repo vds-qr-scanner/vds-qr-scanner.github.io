@@ -1,0 +1,35 @@
+<resources>
+    <!-- Главный экран -->
+    <string name="scan_button">Scanner un code QR</string>
+    <string name="scan_hint">Appuyez pour scanner un code QR</string>
+
+    <string name="dark_theme">Thème sombre</string>
+    <string name="privacy_policy">Politique de confidentialité</string>
+    <string name="auto_open_description">Ouvrir les liens dès le scan</string>
+    <string name="auto_open_on">Les liens s\'ouvriront dès le scan</string>
+    <string name="auto_open_off">Les liens scannés seront d\'abord affichés</string>
+    <string name="language_menu_description">Langue de l\'application</string>
+
+    <!-- Разрешение на камеру -->
+    <string name="camera_permission_title">Accès à la caméra requis</string>
+    <string name="camera_permission_rationale">Pour scanner des codes QR, l\'application a besoin d\'accéder à la caméra.</string>
+    <string name="camera_permission_settings">L\'accès à la caméra est refusé. Activez-le dans les paramètres de l\'application : Autorisations → Caméra.</string>
+    <string name="action_allow">Autoriser</string>
+    <string name="action_open_settings">Ouvrir les paramètres</string>
+    <string name="action_cancel">Annuler</string>
+
+    <!-- Экран сканера -->
+    <string name="scanner_hint">Pointez la caméra vers un code QR</string>
+    <string name="scanner_camera_error">Impossible de démarrer la caméra</string>
+    <string name="action_close">Fermer</string>
+    <string name="torch_on">Allumer la lampe torche</string>
+    <string name="torch_off">Éteindre la lampe torche</string>
+
+    <!-- Результат сканирования -->
+    <string name="result_qr_description">Code QR scanné</string>
+    <string name="action_open">Ouvrir</string>
+    <string name="action_copy_link">Copier le lien</string>
+    <string name="action_copy_text">Copier le texte</string>
+    <string name="link_no_app">Aucune application ne peut ouvrir ce lien</string>
+    <string name="copied">Copié</string>
+</resources>

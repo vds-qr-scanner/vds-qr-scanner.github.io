@@ -1,0 +1,35 @@
+<resources>
+    <!-- Главный экран -->
+    <string name="scan_button">Ler código QR</string>
+    <string name="scan_hint">Toque para ler um código QR</string>
+
+    <string name="dark_theme">Tema escuro</string>
+    <string name="privacy_policy">Política de privacidade</string>
+    <string name="auto_open_description">Abrir links logo após a leitura</string>
+    <string name="auto_open_on">Os links serão abertos logo após a leitura</string>
+    <string name="auto_open_off">Os links lidos serão mostrados primeiro</string>
+    <string name="language_menu_description">Idioma do app</string>
+
+    <!-- Разрешение на камеру -->
+    <string name="camera_permission_title">Acesso à câmera necessário</string>
+    <string name="camera_permission_rationale">Para ler códigos QR, o app precisa de acesso à câmera.</string>
+    <string name="camera_permission_settings">O acesso à câmera foi negado. Ative-o nas configurações do app: Permissões → Câmera.</string>
+    <string name="action_allow">Permitir</string>
+    <string name="action_open_settings">Abrir configurações</string>
+    <string name="action_cancel">Cancelar</string>
+
+    <!-- Экран сканера -->
+    <string name="scanner_hint">Aponte a câmera para um código QR</string>
+    <string name="scanner_camera_error">Não foi possível iniciar a câmera</string>
+    <string name="action_close">Fechar</string>
+    <string name="torch_on">Ligar lanterna</string>
+    <string name="torch_off">Desligar lanterna</string>
+
+    <!-- Результат сканирования -->
+    <string name="result_qr_description">Código QR lido</string>
+    <string name="action_open">Abrir</string>
+    <string name="action_copy_link">Copiar link</string>
+    <string name="action_copy_text">Copiar texto</string>
+    <string name="link_no_app">Nenhum app encontrado para abrir este link</string>
+    <string name="copied">Copiado</string>
+</resources>
