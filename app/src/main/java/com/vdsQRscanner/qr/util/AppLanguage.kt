@@ -34,10 +34,10 @@ fun setAppLanguage(language: AppLanguage) {
 }
 
 /**
- * Адрес политики конфиденциальности на GitHub Pages.
- * TODO: заменить YOUR_GITHUB_LOGIN на логин GitHub после публикации страниц.
+ * Адрес политики конфиденциальности на GitHub Pages: сайт организации vds-qr-scanner
+ * (этот же репозиторий vds-qr-scanner.github.io, страницы — в папке docs).
  */
-private const val PRIVACY_POLICY_BASE_URL = "https://YOUR_GITHUB_LOGIN.github.io/vds-qr-scanner/"
+private const val PRIVACY_POLICY_BASE_URL = "https://vds-qr-scanner.github.io/"
 
 /** Страница политики на нужном языке, например …/vds-qr-scanner/de.html. */
 fun privacyPolicyUri(language: AppLanguage): Uri =
